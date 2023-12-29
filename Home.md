@@ -1,5 +1,5 @@
 # Skyward Student Import - Automating Account Creation from WSIPC to Active Directory and Beyond
-## A home-grown solution by Matthew w. Ross (mwross@napavineschools.org)
+## A home-grown solution by Matthew W. Ross (mwross@napavineschools.org)
 
 **NOTE: This documentation is not complete. It is a work in progress!**
 
